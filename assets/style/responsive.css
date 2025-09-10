@@ -1,0 +1,72 @@
+/* PC (>=1024px) */
+@media (min-width: 1024px) {
+  .body-content {
+    /* min-height: 100vh; */
+  }
+}
+
+/* Tablet (740px - 1023px) */
+@media (min-width: 740px) and (max-width: 1023px) {
+  .main {
+    flex-direction: column;
+  }
+  .body-content {
+    flex-direction: column;
+
+  }
+
+  .banner {
+    flex-direction: column;
+  }
+
+  .bottom-row {
+    flex-direction: column;
+  }
+
+  .bottom-row > .box-mid {
+    min-height: 150px;
+  }
+  .right {
+    flex-direction: column;
+  }
+
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Mobile (<=739px) */
+@media (max-width: 739px) {
+   .main {
+    flex-direction: column;
+  }
+  .body-content {
+    flex-direction: column;
+
+  }
+  .banner {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .bottom-row {
+    flex-direction: column;
+  }
+
+  .bottom-row > .box-mid {
+    min-height: 150px;
+  }
+  .right {
+    flex-direction: column;
+  }
+  .mobile-menu-btn{
+        display: block; /* Hiện nút menu */
+    }
+  .header-right {
+        display: none; /*ẩn menu phải*/
+    }
+
+  html {
+    font-size: 12px;
+  }
+}
